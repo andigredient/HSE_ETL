@@ -1,8 +1,0 @@
-openmeteo-requests
-requests-cache
-retry-requests
-pandas
-psycopg2-binary
-python-dotenv
-jupyter
-ipykernel
